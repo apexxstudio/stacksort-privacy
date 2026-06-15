@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Stack Sort — Privacy Policy</title>
+<style>
+  :root {
+    --bg-top:#0d0d1f; --bg-bottom:#12082a;
+    --ink:#ffffff;
+    --body:rgba(255,255,255,0.74);
+    --muted:rgba(255,255,255,0.46);
+    --line:rgba(255,255,255,0.10);
+    --card:rgba(255,255,255,0.05);
+    --card-line:rgba(255,255,255,0.09);
+    --accent:#7C6EE6;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    color: var(--body);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65; -webkit-text-size-adjust: 100%;
+    background:
+      radial-gradient(1200px 700px at 50% -10%, rgba(124,110,230,0.18), transparent 60%),
+      linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+  .wrap { max-width: 740px; margin: 0 auto; padding: 44px 22px 90px; }
+
+  header { text-align: center; margin-bottom: 34px; }
+  .balls { display: flex; gap: 9px; justify-content: center; margin-bottom: 20px; }
+  .ball {
+    width: 18px; height: 18px; border-radius: 50%;
+    position: relative; box-shadow: 0 4px 12px rgba(0,0,0,0.35);
+  }
+  .ball::after {
+    content: ""; position: absolute; top: 3px; left: 4px;
+    width: 6px; height: 4px; border-radius: 50%;
+    background: rgba(255,255,255,0.55); transform: rotate(-20deg);
+  }
+  h1 { font-size: 28px; margin: 0 0 8px; color: var(--ink); letter-spacing: 0.2px; }
+  .sub { color: var(--muted); font-size: 13.5px; margin: 0; }
+
+  .lead {
+    font-size: 15.5px; color: var(--body);
+    background: var(--card); border: 1px solid var(--card-line);
+    border-radius: 16px; padding: 18px 20px; margin: 0 0 30px;
+  }
+  h2 {
+    font-size: 19px; margin: 36px 0 12px; color: var(--ink);
+    display: flex; align-items: center; gap: 10px;
+  }
+  h2::before {
+    content: ""; width: 4px; height: 19px; border-radius: 3px;
+    background: var(--accent); display: inline-block; flex: none;
+  }
+  h3 { font-size: 15.5px; margin: 22px 0 6px; color: rgba(255,255,255,0.9); }
+  p, li { font-size: 15px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  strong { color: rgba(255,255,255,0.92); }
+  code {
+    background: rgba(255,255,255,0.08); padding: 1px 6px; border-radius: 6px;
+    font-size: 13px; color: rgba(255,255,255,0.85);
+  }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 7px; }
+
+  .tablecard {
+    background: var(--card); border: 1px solid var(--card-line);
+    border-radius: 16px; overflow: hidden; margin: 14px 0;
+  }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { text-align: left; padding: 12px 14px; vertical-align: top; }
+  th { background: rgba(124,110,230,0.16); color: var(--ink); font-weight: 600; }
+  td { border-top: 1px solid var(--line); color: var(--body); }
+  tr td:first-child { color: rgba(255,255,255,0.88); font-weight: 500; }
+
+  .note {
+    background: rgba(124,110,230,0.10);
+    border: 1px solid rgba(124,110,230,0.30);
+    border-radius: 14px; padding: 15px 18px; margin: 18px 0; font-size: 14px;
+    color: var(--body);
+  }
+
+  .contact {
+    background: var(--card); border: 1px solid var(--card-line);
+    border-radius: 16px; padding: 20px 22px; margin-top: 14px;
+  }
+  .contact .name { color: var(--ink); font-weight: 700; font-size: 16px; }
+
+  footer {
+    margin-top: 52px; padding-top: 22px; border-top: 1px solid var(--line);
+    color: var(--muted); font-size: 13px; text-align: center;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="balls">
+      <span class="ball" style="background:#7C6EE6"></span>
+      <span class="ball" style="background:#1DB8A3"></span>
+      <span class="ball" style="background:#E8593C"></span>
+      <span class="ball" style="background:#F0A030"></span>
+      <span class="ball" style="background:#5BAEE8"></span>
+      <span class="ball" style="background:#D95B8F"></span>
+      <span class="ball" style="background:#7DC42A"></span>
+    </div>
+    <h1>Privacy Policy</h1>
+    <p class="sub">Stack Sort &middot; Last updated June 14, 2026</p>
+  </header>
+
+  <p class="lead">This Privacy Policy explains how <strong>Stack Sort</strong> (the "App", package name <code>com.stacksort</code>) handles your information. The App is developed and operated by <strong>ApexX Studio</strong> (Rohit), based in Jaipur, India ("we", "us", "our"). By installing or using Stack Sort you agree to the practices described here. If you do not agree, please do not use the App.</p>
+
+  <h2>1. Summary</h2>
+  <ul>
+    <li>You can play as a <strong>guest</strong> without giving us any personal information.</li>
+    <li>If you choose to <strong>sign in with Google</strong>, we use your Google account name, email address, profile photo, and a unique account ID to back up your game progress.</li>
+    <li>We use third-party services for <strong>ads</strong> (Google AdMob), <strong>in-app purchases</strong> (Google Play Billing and RevenueCat), and <strong>account &amp; cloud save</strong> (Google Firebase).</li>
+    <li>We do <strong>not sell</strong> your personal information, and we do <strong>not share</strong> it with third parties for their own marketing.</li>
+    <li>You can <strong>delete your cloud data and your account</strong> at any time from within the App.</li>
+  </ul>
+
+  <h2>2. Information We Collect and Why</h2>
+
+  <h3>2.1 Account information (only if you sign in with Google)</h3>
+  <p>Stack Sort lets you play as an anonymous guest or sign in with Google. If you sign in with Google, we receive from your Google account:</p>
+  <ul>
+    <li>Your display name</li>
+    <li>Your email address</li>
+    <li>Your Google profile photo</li>
+    <li>A unique user ID assigned to your account</li>
+  </ul>
+  <p>We use this to identify your account so your game progress can be securely backed up and restored across devices. If you play as a guest, an anonymous ID is created for you that is <strong>not</strong> linked to any personal information.</p>
+
+  <h3>2.2 Game progress and app activity</h3>
+  <p>The App stores your gameplay data, including: levels completed, stars earned, best move counts, in-game coins, owned and active cosmetic skins, selected theme, daily-challenge records and streaks, achievements, and tutorial progress. This data is stored on your device. If you are signed in with Google, it is also backed up to the cloud (Google Firebase Firestore) so you don't lose progress if you change or reinstall on a device.</p>
+
+  <h3>2.3 Purchase information</h3>
+  <p>If you buy in-app products (such as coin packs or "Remove Ads"), the purchase is processed by <strong>Google Play Billing</strong> and managed through <strong>RevenueCat</strong>. We receive a record of which products you purchased so we can deliver them and restore them later. <strong>We never receive or store your full payment card details</strong> — those are handled entirely by Google.</p>
+
+  <h3>2.4 Advertising data</h3>
+  <p>Stack Sort shows ads through <strong>Google AdMob</strong>. To serve ads, AdMob and Google may collect and process certain device information, including a device advertising identifier and approximate, non-precise technical data. Stack Sort currently requests <strong>non-personalized ads only</strong>. Where required by law, you will be asked for consent before ads are shown, and you can adjust your choice.</p>
+
+  <h3>2.5 Information we do NOT collect</h3>
+  <p>We do not knowingly collect your precise location, contacts, photos, messages, microphone, or camera data. The App does not include analytics or crash-reporting tracking of your in-game behavior beyond what is described above.</p>
+
+  <h2>3. Data Summary</h2>
+  <div class="tablecard">
+    <table>
+      <thead>
+        <tr><th>Data</th><th>Collected when</th><th>Purpose</th><th>Shared?</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Name, email, profile photo, account ID</td><td>You sign in with Google</td><td>Account &amp; cloud backup</td><td>No</td></tr>
+        <tr><td>Game progress &amp; activity</td><td>You play the game</td><td>App functionality, cloud backup</td><td>No</td></tr>
+        <tr><td>Purchase history</td><td>You make an in-app purchase</td><td>Deliver &amp; restore purchases</td><td>No</td></tr>
+        <tr><td>Advertising / device identifier</td><td>Ads are shown</td><td>Serve ads</td><td>With ad provider (Google)</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>4. Third-Party Services</h2>
+  <p>We rely on the following service providers. Each has its own privacy policy:</p>
+  <ul>
+    <li><strong>Google AdMob</strong> (advertising) — <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
+    <li><strong>Google Firebase</strong> (authentication &amp; cloud save) — <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></li>
+    <li><strong>Google Play Billing</strong> (purchases) — <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
+    <li><strong>RevenueCat</strong> (purchase management) — <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">revenuecat.com/privacy</a></li>
+  </ul>
+
+  <h2>5. How Your Data Is Stored and Protected</h2>
+  <p>Data sent between the App and our cloud services is encrypted in transit using industry-standard HTTPS/TLS. Cloud-saved game data is stored in Google Firebase Firestore under your account, and access rules restrict each user's data so that it can only be read or written by that signed-in user.</p>
+
+  <h2>6. Data Retention and Deletion</h2>
+  <p>You are in control of your data:</p>
+  <ul>
+    <li><strong>Delete cloud data</strong> — In <em>Settings → Account</em>, signed-in users can delete their cloud-saved data.</li>
+    <li><strong>Delete account</strong> — Deleting your account removes your user record from our authentication system.</li>
+    <li><strong>Reset progress</strong> — <em>Settings → Reset All Progress</em> clears the game data stored on your device.</li>
+    <li><strong>Uninstall</strong> — Removing the App deletes the data stored locally on your device.</li>
+  </ul>
+  <div class="note">We retain cloud-saved data only as long as your account exists. Once you delete your cloud data or account, it is removed from active storage; residual backups are purged in the normal course of our providers' operations.</div>
+
+  <h2>7. Children's Privacy</h2>
+  <p>Stack Sort is a general-audience puzzle game and is not directed at children under the age of 13 (or the equivalent minimum age in your country). We do not knowingly collect personal information from children. If you believe a child has provided us with personal information, please contact us and we will delete it.</p>
+
+  <h2>8. Your Rights</h2>
+  <p>Depending on where you live (for example, under the EU/UK GDPR or India's Digital Personal Data Protection Act), you may have the right to access, correct, or delete your personal data, and to withdraw consent. You can exercise most of these rights directly in the App, or by contacting us using the details below.</p>
+
+  <h2>9. Changes to This Policy</h2>
+  <p>We may update this Privacy Policy from time to time. When we do, we will revise the "Last updated" date at the top of this page. Significant changes may also be communicated within the App.</p>
+
+  <h2>10. Contact Us</h2>
+  <p>If you have any questions about this Privacy Policy or your data, contact us at:</p>
+  <div class="contact">
+    <div class="name">ApexX Studio</div>
+    <div>Email: <a href="mailto:support.apexxstudio@gmail.com">support.apexxstudio@gmail.com</a></div>
+  </div>
+
+  <footer>
+    © 2026 ApexX Studio · Stack Sort · All rights reserved.
+  </footer>
+
+</div>
+</body>
+</html>
